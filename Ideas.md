@@ -1,0 +1,3 @@
+- include brand colors css http://brandcolors.net/ in assets
+- add method to match brand colors: lower case, strip symbols ..
+- update to use a dictionary or read from css
