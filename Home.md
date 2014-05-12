@@ -6,3 +6,4 @@
 
 # Misc
 - for another take on brand colors, check out https://github.com/marcelvoss/UIColor-BrandColors
+- contribute to https://github.com/brandcolors/feedback/
