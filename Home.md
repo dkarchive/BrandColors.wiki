@@ -1,6 +1,8 @@
 # Ideas
 - change t-mobile usa to t-mobile
-- update method to match brand colors: lower case, strip symbols ..
+- update method to match brand: lower case, strip symbols.. 
+    - Yahoo, Yahoo!
+    - T-Mobile, T-Mobile USA
 - way to parse brandcolors.css file
 - support multiple brand colors: should return list of `UIColor`
 
