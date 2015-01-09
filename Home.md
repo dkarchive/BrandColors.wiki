@@ -1,5 +1,5 @@
 # Ideas
-- parse brandcolors.css into objc category
+- generate source files from http://brandcolors.net brandcolors.css 
 - support multiple brand colors: should return list of `UIColor`
 
 # Misc
