@@ -1,5 +1,5 @@
 # Ideas
-- generate source files from http://brandcolors.net brandcolors.css 
+- generate source files from http://brandcolors.net brandcolors.css and custom additions 
 - support multiple brand colors: should return list of `UIColor`
 
 # Misc
